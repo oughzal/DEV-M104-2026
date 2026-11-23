@@ -1,0 +1,60 @@
+
+h1{
+    /* color du tex */
+    color : red;
+    border : 1px solid green;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: aqua;
+}
+/* sélécteur d'élément */
+section{
+    background-color: rgb(15, 150, 64);
+    color: white;
+}
+/* sélecteur d'identifiant (ID) */
+#p1{
+    color: rgb(150, 90, 12);
+}
+
+/* selecteur de classe */
+.c1{
+    color: green;
+}
+
+*{
+    color: blueviolet;
+}
+h1,h1,h3,h4,h5,h6{
+    color: bisque;
+    border: 1px solid black;
+}
+article p{
+    color:aqua
+}
+p[title="title"]{
+    border: 3px solid black;
+}
+
+a{
+    color: blue;
+    border: 2px solid blue;
+    background: red;
+    padding: 10px;
+    text-decoration: none;
+}
+a:hover{
+  background-color: aqua;
+  color: blueviolet;  
+}
+p::first-letter{
+    background-color: bisque;
+    font-size: 4em;
+}
+p::selection{
+    background-color: coral;
+}
+body:first-child{
+    background-color: darkseagreen;
+}
+
