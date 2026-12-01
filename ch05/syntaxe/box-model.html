@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box Model</title>
+    <style>
+        .d{
+            width:100px;
+            height: 100px;
+            border : 10px solid black;
+            padding: 30px;
+            margin: 5px;
+            margin-bottom: 30px;
+            box-sizing: border-box;
+        }
+        #l1{
+            text-decoration: none;
+            border: 2px solid #ddd;
+            padding: 12px 20px;
+            font-size: 2em;
+            background-color: #1d4ed8;
+            color: white;
+            border-radius: 10px;
+        }
+        #l1:hover{
+           background-color: #05b2ec; 
+           cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="d1" class="d">1</div>
+    <div id="d2"  class="d">2</div>
+    <div id="d3" class="d">3</div>
+    <div id="d4" class="d">4</div>
+    <a href="#" id="l1">OFPPT</a>
+</body>
+</html>

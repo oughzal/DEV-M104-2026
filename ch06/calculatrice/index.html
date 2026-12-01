@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#161923">
+    <title>Calculatrice — macOS Ventura</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="calculator" aria-label="Calculatrice">
+        <header class="titlebar">
+            <div class="window-controls" aria-hidden="true">
+                <span class="window-dot window-dot--close"></span>
+                <span class="window-dot window-dot--minimize"></span>
+                <span class="window-dot window-dot--zoom"></span>
+            </div>
+            <span class="window-title">Calculatrice</span>
+            <span class="titlebar-spacer" aria-hidden="true"></span>
+        </header>
+
+        <output class="display" id="display" aria-live="polite" aria-atomic="true">0</output>
+
+        <section class="keypad" aria-label="Touches de la calculatrice">
+            <button class="key key--utility" type="button" data-action="clear" aria-label="Tout effacer">AC</button>
+            <button class="key key--utility" type="button" data-action="sign" aria-label="Changer le signe">+/−</button>
+            <button class="key key--utility" type="button" data-action="percent" aria-label="Pourcentage">%</button>
+            <button class="key key--operator" type="button" data-action="operator" data-value="/" aria-label="Diviser">÷</button>
+
+            <button class="key" type="button" data-action="digit" data-value="7">7</button>
+            <button class="key" type="button" data-action="digit" data-value="8">8</button>
+            <button class="key" type="button" data-action="digit" data-value="9">9</button>
+            <button class="key key--operator" type="button" data-action="operator" data-value="*" aria-label="Multiplier">×</button>
+
+            <button class="key" type="button" data-action="digit" data-value="4">4</button>
+            <button class="key" type="button" data-action="digit" data-value="5">5</button>
+            <button class="key" type="button" data-action="digit" data-value="6">6</button>
+            <button class="key key--operator" type="button" data-action="operator" data-value="-" aria-label="Soustraire">−</button>
+
+            <button class="key" type="button" data-action="digit" data-value="1">1</button>
+            <button class="key" type="button" data-action="digit" data-value="2">2</button>
+            <button class="key" type="button" data-action="digit" data-value="3">3</button>
+            <button class="key key--operator" type="button" data-action="operator" data-value="+" aria-label="Additionner">+</button>
+
+            <button class="key key--zero" type="button" data-action="digit" data-value="0">0</button>
+            <button class="key" type="button" data-action="decimal" aria-label="Virgule">,</button>
+            <button class="key key--operator" type="button" data-action="equals" aria-label="Égal">=</button>
+        </section>
+    </main>
+</body>
+</html>
